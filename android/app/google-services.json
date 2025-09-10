@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "351772471858",
+    "project_id": "life-arc",
+    "storage_bucket": "life-arc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:351772471858:android:77537fc78fba531ffa822b",
+        "android_client_info": {
+          "package_name": "com.example.life_arcs"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_FDcelQNFOvger9ZG0XrzwuSvkMbB2u4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
